@@ -16,9 +16,12 @@
 
 ## Featured Projects
 
+<!-- FEATURED_PROJECTS_START -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=bramhaaa&theme=github-dark&mode=dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F184844389%3Fu%3D1d93286a129b7c03e4275777bdd47bb9dbaa8c1c%26v%3D4" alt="Featured GitHub Projects" width="100%" />
+  <a href="https://github.com/Bramhaaa/AutoHeal"><img src="./cards/project-1.svg" alt="AutoHeal" width="49.5%" /></a><a href="https://github.com/Bramhaaa/SyncCanvas"><img src="./cards/project-2.svg" alt="SyncCanvas" width="49.5%" /></a><br>
+  <a href="https://github.com/Bramhaaa/PaperMind"><img src="./cards/project-3.svg" alt="PaperMind" width="49.5%" /></a><a href="https://github.com/Bramhaaa/Hover-Dock"><img src="./cards/project-4.svg" alt="Hover-Dock" width="49.5%" /></a>
 </p>
+<!-- FEATURED_PROJECTS_END -->
 
 ## Languages & Technologies
 
@@ -80,12 +83,12 @@
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=bramhaaa&theme=github-dark&mode=dark" alt="GitHub Stats" width="49%" />
+  <img src="./cards/stats.svg" alt="Profile Signal" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=bramhaaa&theme=dark&hide_border=true&background=0D1117&border=30363D&ring=818CF8&fire=818CF8&currStreakLabel=818CF8" alt="GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=bramhaaa&theme=github-dark&mode=dark" alt="Top Languages" width="80%" />
+  <img src="./cards/stack.svg" alt="Language Stack" width="80%" />
 </p>
 
 
