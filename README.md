@@ -18,8 +18,8 @@
 
 <!-- FEATURED_PROJECTS_START -->
 <p align="center">
-  <a href="https://github.com/Bramhaaa/AutoHeal"><img src="./cards/project-1.svg" alt="AutoHeal" width="49.5%" /></a><a href="https://github.com/Bramhaaa/SyncCanvas"><img src="./cards/project-2.svg" alt="SyncCanvas" width="49.5%" /></a><br>
-  <a href="https://github.com/Bramhaaa/PaperMind"><img src="./cards/project-3.svg" alt="PaperMind" width="49.5%" /></a><a href="https://github.com/Bramhaaa/Hover-Dock"><img src="./cards/project-4.svg" alt="Hover-Dock" width="49.5%" /></a>
+  <a href="https://github.com/Bramhaaa/Sift_search_engine"><img src="./cards/project-1.svg" alt="Sift_search_engine" width="49.5%" /></a><a href="https://github.com/Bramhaaa/AutoHeal"><img src="./cards/project-2.svg" alt="AutoHeal" width="49.5%" /></a><br>
+  <a href="https://github.com/Bramhaaa/SyncCanvas"><img src="./cards/project-3.svg" alt="SyncCanvas" width="49.5%" /></a><a href="https://github.com/Bramhaaa/PaperMind"><img src="./cards/project-4.svg" alt="PaperMind" width="49.5%" /></a>
 </p>
 <!-- FEATURED_PROJECTS_END -->
 
